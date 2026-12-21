@@ -18,7 +18,7 @@
   "maxLineLength": null,
   "separateMarkupExtensions": true,
   "noWrapElements": [
-    "RadialGradientBrush", "GradientStop", "LinearGradientBrush",
+    "RadialGradientBrush", "GradientStop", "LinearGradientBrush", "DropShadowEffect",
     "ScaleTransform", "SkewTransform", "RotateTransform", "TranslateTransform",
     "Trigger", "Condition", "Setter"
   ],
@@ -32,12 +32,15 @@
     "xmlns:d",
     "xmlns:mc",
 
-    // Smart
-    "xmlns:s",
-    "xmlns:navigation",
+    // .NET APIs
+    "xmlns:logging",
 
     // Behaviors
     "xmlns:i",
+
+    // Smart
+    "xmlns:s",
+    "xmlns:navigation",
 
     // Resources
     "xmlns:fonts",
@@ -45,6 +48,8 @@
 
     // Application
     "xmlns:application",
+    "xmlns:app",
+    "xmlns:local",
     "xmlns:shell",
     "xmlns:diagnostics",
 
@@ -132,6 +137,7 @@
     // Window
     "ResizeMode",
     "WindowStartupLocation, SizeToContent, ShowInTaskbar",
+    "ShowIconOnTitleBar, WindowTransitionsEnabled",
 
     // Attached properties
     "controls:*",
@@ -185,6 +191,7 @@
     "Text",
     "Content",
     "Glyph",
+    "PlaceholderText",
     "ImageSource",
 
     // Appearance
@@ -240,10 +247,12 @@
     "MoveCommand",
 
     // Auto suggest box
-    "PlaceholderText",
     "QueryIcon",
     "NoResultsText",
     "QuerySubmittedCommand",
+
+    // Slider
+    "IsSnapToTickEnabled, TickFrequency",
 
     // Popup
     "HorizontalOffset, VerticalOffset",
