@@ -39,7 +39,9 @@
                         Grid.Row="1"
                         SelectedItem="{x:Bind ViewModel.SelectedItem, Mode=TwoWay}"
                         FooterMenuItemsSource="{x:Bind ViewModel.Menu.FooterItems}"
-                        IsBackButtonVisible="Collapsed" IsPaneToggleButtonVisible="False" IsSettingsVisible="False"
+                        IsBackButtonVisible="Collapsed"
+                        IsPaneToggleButtonVisible="False"
+                        IsSettingsVisible="False"
                         MenuItemsSource="{x:Bind ViewModel.Menu.Items}">
             <NavigationView.MenuItemTemplate>
                 <DataTemplate x:DataType="shell:NavigationItem">
