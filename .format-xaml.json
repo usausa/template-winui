@@ -20,7 +20,8 @@
   "noWrapElements": [
     "RadialGradientBrush", "GradientStop", "LinearGradientBrush", "DropShadowEffect",
     "ScaleTransform", "SkewTransform", "RotateTransform", "TranslateTransform",
-    "Trigger", "Condition", "Setter"
+    "Trigger", "Condition", "Setter",
+    "sd:MapToTextEntry", "sd:MapToColorEntry", "sd:MapToBrushEntry", "sd:MapToBoolEntry"
   ],
   "rootElementWrap": "default",
 
@@ -100,6 +101,9 @@
     "TargetName",
     "Property",
 
+    // Behavior key
+    "s:Behavior.Key",
+
     // Attached layout
     "Grid.Row, Grid.RowSpan, Grid.Column, Grid.ColumnSpan",
     "Canvas.Left, Canvas.Top, Canvas.Right, Canvas.Bottom",
@@ -127,6 +131,7 @@
     // Attached properties
     "controls:*",
     "behaviors:*",
+    "si:*",
     "navigation:*",
     "effects:*",
 
@@ -217,7 +222,14 @@
     "*:*",
 
     // Events
-    "Click"
+    "Click",
+
+    // Converter properties
+    "TrueValue, FalseValue",
+    "HandleEmptyString",
+    "NullValue",
+    "NonNullValue",
+    "DefaultValue"
   ],
   "separateAttributeGroups": true,
   "separateCatchAllAttributes": true,
@@ -228,6 +240,10 @@
   "closingBracketOnNewLine": false,
   "spaceBeforeClosingSlash": true,
   "collapseEmptyElements": "whitespace",
+
+  // Attribute values
+  "formatMarkupExtensions": true,
+  "thicknessAttributes": [ "Margin", "Padding", "BorderThickness", "ThumbnailClipMargin", "CornerRadius" ],
 
   // Comments
   "commentPadding": 1
