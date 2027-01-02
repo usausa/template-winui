@@ -18,8 +18,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="BunnyTail.DependencyInjection" Version="2.3.0" />
-    <PackageReference Include="BunnyTail.XamlProperty.WinUI" Version="2.0.0" />
+    <PackageReference Include="BunnyTail.DependencyInjection" Version="2.4.0" />
+    <PackageReference Include="BunnyTail.XamlProperty.WinUI" Version="2.1.0" />
     <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="11.0.1" />
     <PackageReference Include="Microsoft.WindowsAppSDK.WinUI" Version="2.7.2" />
@@ -30,14 +30,14 @@
     <PackageReference Include="Serilog.Sinks.Debug" Version="3.0.1" />
     <PackageReference Include="Serilog.Sinks.File" Version="8.0.0" />
     <PackageReference Include="System.Reactive" Version="7.0.0" />
-    <PackageReference Include="Usa.Smart.Core" Version="3.3.0" />
-    <PackageReference Include="Usa.Smart.Mvvm" Version="3.2.0" />
-    <PackageReference Include="Usa.Smart.Navigation" Version="3.24.0" />
-    <PackageReference Include="Usa.Smart.Navigation.Extensions.DependencyInjection" Version="3.24.0" />
-    <PackageReference Include="Usa.Smart.Navigation.WinUI" Version="3.24.0" />
-    <PackageReference Include="Usa.Smart.Reactive" Version="3.1.0" />
-    <PackageReference Include="Usa.Smart.WinUI" Version="3.2.0" />
-    <PackageReference Include="Usa.Smart.WinUI.Extensions" Version="3.2.0" />
+    <PackageReference Include="Usa.Smart.Core" Version="3.5.0" />
+    <PackageReference Include="Usa.Smart.Mvvm" Version="3.3.0" />
+    <PackageReference Include="Usa.Smart.Navigation" Version="3.25.0" />
+    <PackageReference Include="Usa.Smart.Navigation.Extensions.DependencyInjection" Version="3.25.0" />
+    <PackageReference Include="Usa.Smart.Navigation.WinUI" Version="3.25.0" />
+    <PackageReference Include="Usa.Smart.Reactive" Version="3.2.0" />
+    <PackageReference Include="Usa.Smart.WinUI" Version="3.3.0" />
+    <PackageReference Include="Usa.Smart.WinUI.Extensions" Version="3.3.0" />
     <PackageReference Include="WinUIEx" Version="2.10.0" />
   </ItemGroup>
 
